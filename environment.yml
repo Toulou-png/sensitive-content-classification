@@ -1,0 +1,14 @@
+name: mlops-sensitive-content
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pytorch=2.0.0
+  - torchvision
+  - transformers
+  - pillow
+  - pip:
+    - -r requirements.txt

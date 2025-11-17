@@ -1,0 +1,15 @@
+project:
+  name: "sensitive-content-detector"
+  version: "1.0.0"
+  environment: "development"
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  models: "models"
+  test_sets: "data/test_sets"
+  logs: "logs"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

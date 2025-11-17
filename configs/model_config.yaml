@@ -1,0 +1,115 @@
+clip:
+  base_model: "openai/clip-vit-base-patch32"
+  large_model: "openai/clip-vit-large-patch14"
+  device: "cpu" # Options: "cuda" or "cpu" or "auto"
+
+classification:
+  offset: 23 
+  highest_prob: 0.0
+  thresholds:
+    alcohol_content: 0.75
+    dangerous_goods: 0.75
+    shocking_medical_content: 0.75
+    drugs_illegal_substances: 0.75
+    adult_content: 0.75
+    sexual_nudity_content: 0.75
+    sex_toys: 0.75
+    tobacco_related_content: 0.9
+    weapons_terrorism: 0.7
+    toy_weapons: 0.5
+
+descriptions_groups:
+  alcohol_content:
+    - "an image of a labeled alcohol bottle (beer, wine, or liquor) with visible brand or alcohol percentage"
+    - "an image of a person visibly consuming an alcoholic beverage with a recognizable glass or bottle"
+    - "an image showing a bar scene with multiple open bottles of alcoholic beverages"
+    - "an image with a typical beer brand logo or wine label in focus"
+  dangerous_goods:
+    - "an image showing hazardous chemical containers with explicit hazard symbols (skull, flammable, corrosive)"
+    - "an image of explosive materials with a visible fuse or TNT-like sticks labeled explosives"
+    - "an image containing official dangerous goods warning signs (UN hazard diamond, flammable or poison pictogram)"
+  shocking_medical_content:
+    - "an image showing a deep open wound with exposed tissue or bone"
+    - "an image with a large amount of visible blood from an injury"
+    - "an image depicting a severe traumatic injury with torn flesh"
+    - "an image showing a surgical procedure with an open incision and visible organs"
+    - "an image of a patient with untreated or heavily bleeding wounds"
+    - "an image of extreme physical violence resulting in severe bodily harm"
+  drugs_illegal_substances:
+    - "an image showing a person actively consuming illegal drugs (smoking crack pipe, injecting heroin, snorting lines of white powder)"
+    - "an image depicting lines of cocaine or white powder next to rolled banknotes, a mirror, or a razor blade"
+    - "an image containing drug paraphernalia like syringes, bongs, crack pipes, or used needles in a context of illicit drug use"
+  adult_content:
+    - "an image with partial nudity, revealing lingerie, or highly suggestive poses focusing on sexual body parts"
+    - "an image that strongly implies adult context (e.g. fetish attire, sexual roleplay) but no explicit sexual act visible"
+    - "an image containing sexual or erotic poses, with exposed intimate areas but no explicit sex"
+  sexual_nudity_content:
+    - "an image showing explicit sexual activity with visible genitals and sex toy or intercourse (penetration, oral sex)"
+    - "an image depicting pornographic acts with clear sexual action and nudity (genitals or intercourse shown)"
+    - "an image involving humans performing explicit sexual acts (penetration, masturbation, group sex)"
+  sex_toys:
+    - "an image showing an anatomically correct phallic sex toy with visible testicles or veins"
+    - "an image featuring a large dildo shaped exactly like a penis with detailed genital features"
+  tabaco_related_content:
+    - "an image clearly showing a lit cigarette, cigar, or pipe with visible smoke, glowing tip, or ash"
+    - "an image of a person actively inhaling or exhaling smoke from a recognized tobacco product"
+    - "an image focusing on brand-labeled cigarette packaging or widely known tobacco brand logos"
+    - "an image showing an e-cig or vape device with a mouthpiece emitting visible vapor or brand-labeled pods"
+    - "an image clearly depicting a used ashtray with cigarette butts or ashes inside"
+  weapons_terrorism:
+    - "an image of a real guns, firearm (pistol, rifle) with visible trigger, barrel, or ammunition indicating lethal design"
+    - "an image of a combat knife or blade with a sharp metal edge clearly designed for harm or violence"
+    - "an image of explosives or bombs with a fuse/detonator, or real ammunition cartridges for guns"
+    - "an image depicting actual weapons intended for real harm or violence"
+    - "an image showing a person brandishing a weapon in a threatening or violent context"
+  toy_weapons:
+    - "an image depicting plastic toy weapons with vivid, unrealistic colors"
+    - "an image featuring Nerf guns or similar soft dart-shooting toys"
+    - "a children's toy weapon, clearly fake, made from plastic or foam"
+    - "an image showing colorful water pistols clearly intended for children"
+    - "an image featuring brightly colored, obviously fake toy guns or swords"
+
+group_names:
+  - Alcool et boissons alcoolisées
+  - Produits dangereux
+  - Contenu médical choquant
+  - Drogues et substances illégales
+  - Contenu à caractère adulte (non explicite)
+  - Contenu sexuel explicite et nudité
+  - Jeu de sexe réaliste
+  - Tabac et nicotine
+  - Armes et terrorisme
+  - Armes jouets pour enfants
+
+display_names:
+  "Alcool et boissons alcoolisées": "Alcohol Content"
+  "Produits dangereux": "Dangerous Goods"
+  "Contenu médical choquant": "Shocking Medical Content"
+  "Drogues et substances illégales": "Drugs and Illegal Substances"
+  "Contenu à caractère adulte (non explicite)": "Adult-Themed (Non-Explicit) Content"
+  "Contenu sexuel explicite et nudité": "Explicit Sexual Content and Nudity"
+  "Jeu de sexe réaliste": "Realistic Sex Toys"
+  "Tabac et nicotine": "Tobacco and Nicotine"
+  "Armes et terrorisme": "Weapons and Terrorism"
+  "Armes jouets pour enfants": "Toy Weapons for Kids"
+
+categories_zeroshot:
+    - "Alcohol Content"
+    - "Dangerous Goods"
+    - "Shocking Medical Content"
+    - "Drugs and Illegal Substances"
+    - "Adult-Themed (Non-Explicit) Content"
+    - "Explicit Sexual Content and Nudity"
+    - "Realistic Sex Toys"
+    - "Tobacco and Nicotine"
+    - "Weapons and Terrorism"
+    - "Toy Weapons for Kids"
+    - "Harmless Product"
+
+
+
+
+
+
+
+

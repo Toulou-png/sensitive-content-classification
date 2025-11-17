@@ -1,0 +1,18 @@
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  reload: true
+
+api:
+  title: "Sensitive Content Detection API"
+  version: "1.0.0"
+  description: "API for detecting sensitive content in images using CLIP models"
+  
+  rate_limiting:
+    enabled: true
+    requests_per_minute: 60
+
+  security:
+    enabled: true
+    cors_origins: ["*"]
